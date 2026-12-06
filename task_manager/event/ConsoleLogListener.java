@@ -1,0 +1,11 @@
+package airtribe.projects.task_manager.event;
+
+import airtribe.projects.task_manager.model.Task;
+
+public class ConsoleLogListener implements TaskEventListener {
+
+    @Override
+    public void onEvent(String eventType, Task task) {
+        System.out.println("   [LOG] " + eventType + " -> task " + task.getId() + " '" + task.getTitle() + "'");
+    }
+}
